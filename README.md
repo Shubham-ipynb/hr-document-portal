@@ -96,41 +96,38 @@ sequenceDiagram
 Counts across employees, documents, quarantine, tickets and pending approvals, each one a link into
 the queue it represents.
 
-![Control centre](docs/admin_home.png)
+![Control centre](docs/admin__home.png)
 
 ### Document master key
 Shows the active key and performs a full rotation with re-encryption. The field renders empty here —
 this demo has no key.
 
-![Master key](docs/admin_key.png)
+![Master key](docs/admin__key.png)
 
 ### Bulk upload and quarantine
 Documents are matched to employees on ingestion. Anything ambiguous is held rather than guessed.
 
-![Upload](docs/admin_upload.png)
-![Quarantine](docs/admin_quarantine.png)
+![Upload](docs/admin__upload.png)
+![Quarantine](docs/admin__quarantine.png)
 
 ### Directory and approvals
 Employee records with status, and the approval queue where proposed field changes wait for a decision.
 
-![Employees](docs/admin_employees.png)
-![Approvals](docs/admin_requests.png)
+![Employees](docs/admin__employees.png)
+![Approvals](docs/admin__requests.png)
 
 ### Audit trail
 Every action, with actor, target and source address, filterable.
 
-![Audit](docs/admin_audit.png)
+![Audit](docs/admin__audit.png)
 
 ### Departments and storage
 Headcount by department, and the encrypted store's usage.
 
-![Departments](docs/admin_departments.png)
-![Storage](docs/admin_storage.png)
+![Departments](docs/admin__departments.png)
 
 ### Sign-in
 Google OAuth with TOTP; roles are attached to the session, not requested by the client.
-
-![Sign in](docs/login.png)
 
 ---
 
@@ -149,6 +146,12 @@ Google OAuth with TOTP; roles are attached to the session, not requested by the 
 
 **Python** · **FastAPI** · **Jinja2** · **SQLite** · **AES-256-GCM** · **PBKDF-wrapped keys** ·
 **Google OAuth** · **TOTP** · **nginx** · **systemd** · **Linux**
+
+## More of the interface
+
+**Signup Form**
+
+![signup_form](docs/signup_form.png)
 
 ---
 
