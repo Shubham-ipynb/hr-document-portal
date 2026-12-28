@@ -121,10 +121,15 @@ Every action, with actor, target and source address, filterable.
 
 ![Audit](docs/admin_audit.png)
 
-### Employee view and sign-in
-What a non-administrator sees: their own documents only.
+### Departments and storage
+Headcount by department, and the encrypted store's usage.
 
-![Dashboard](docs/dashboard.png)
+![Departments](docs/admin_departments.png)
+![Storage](docs/admin_storage.png)
+
+### Sign-in
+Google OAuth with TOTP; roles are attached to the session, not requested by the client.
+
 ![Sign in](docs/login.png)
 
 ---
